@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ HEAD
 // ==========================================
 // PARTIE 1 : Sélection et modification du DOM
 // ==========================================
@@ -268,9 +268,6 @@ surpriseBtn.addEventListener('click', function () {
     selectMoodButton(allButtons[randomIndex]);
   }
 });
-
 moodButtonsContainer.appendChild(surpriseBtn);
-=======
 const subtitle = document.getElementById("subtitle");
 subtitle.textContent = "Choisis ton humeur et découvre ta playlist personnalisée !";
->>>>>>> da1631a9cfe0f49b1e8958751d11664502199cec
