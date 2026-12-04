@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodTunes 🎵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <h1>🎵 MoodTunes</h1>
+    <p id="subtitle">Dis-moi comment tu vas, je te fais une playlist !</p>
+    <!-- Bouton bascule de thème (Exercice 1.2) -->
+    <button id="theme-btn" type="button" aria-label="Basculer entre le mode nuit et le mode jour">🌙 Mode nuit</button>
+  </header>
+
+  <main id="app">
+    <section id="mood-selector">
+      <h2>Comment tu te sens aujourd'hui ?</h2>
+      <div id="mood-buttons">
+        <!-- Les boutons seront ajoutés ici -->
+      </div>
+    </section>
+
+    <section id="playlist-section" class="hidden">
+      <h2 id="playlist-title"></h2>
+
+      <!-- Champ de recherche (Exercice 3.2) -->
+      <input
+        type="text"
+        id="search-input"
+        placeholder="🔍 Rechercher une chanson..."
+        aria-label="Rechercher une chanson dans la playlist"
+      >
+
+      <ul id="playlist"></ul>
+    </section>
+
+    <section id="custom-section">
+      <h2>Ajoute ta propre chanson 🎤</h2>
+      <div id="add-song-form">
+        <input
+          type="text"
+          id="song-input"
+          placeholder="Titre - Artiste"
+          aria-label="Titre et artiste de la chanson à ajouter"
+        >
+        <button id="add-btn" type="button">Ajouter</button>
+      </div>
+      <p id="feedback-msg" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>Tu as sélectionné <span id="mood-count">0</span> humeur(s) aujourd'hui.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
