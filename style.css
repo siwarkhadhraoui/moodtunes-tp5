@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Styles généraux et accessibilité */
 * {
   box-sizing: border-box;
@@ -155,4 +156,17 @@ body.dark #playlist li {
 
 .feedback-info {
   color: #7c3aed;
+=======
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f4f4f9;
+  color: #222;
+}
+
+.hidden {
+  display: none;
+>>>>>>> da1631a9cfe0f49b1e8958751d11664502199cec
 }
