@@ -1,0 +1,158 @@
+/* Styles généraux et accessibilité */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Focus clavier visible (Exercice 4.2) */
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+/* Animation d'entrée du header (Exercice 1.1) */
+.animated {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mode nuit (Exercice 1.2) */
+body.dark {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+body.dark #playlist li {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Boutons d'humeur (Exercice 2.1 & 4.1) */
+#mood-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mood-btn {
+  padding: 10px 16px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #111827;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.mood-btn:hover {
+  transform: translateY(-2px);
+}
+
+.mood-btn.selected {
+  border: 3px solid #111827;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  transform: scale(1.03);
+}
+
+/* Section playlist et transition douce (Exercice 2.2 & 4.1) */
+#playlist-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  margin-top: 24px;
+}
+
+#playlist-section.hidden {
+  display: none;
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+#search-input,
+#song-input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #94a3b8;
+  font-size: 0.95rem;
+}
+
+#add-btn,
+#theme-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #64748b;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+/* Éléments de la liste et bouton supprimer (Exercice 2.2, 2.3 & 3.1) */
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+}
+
+#playlist li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: rgba(124, 58, 237, 0.08);
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid #dc2626;
+  color: #dc2626;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Messages de validation et feedback (Exercice 2.3, 3.1 & 3.2) */
+#feedback-msg {
+  margin-top: 10px;
+  min-height: 1.2em;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+}
+
+.feedback-error {
+  color: #dc2626;
+}
+
+.feedback-success {
+  color: #16a34a;
+}
+
+.feedback-info {
+  color: #7c3aed;
+}
